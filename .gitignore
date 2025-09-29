@@ -1,0 +1,60 @@
+# Build outputs
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio artifacts
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+ipch/
+
+# Tooling caches
+_ReSharper.Caches/
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Logs & temp
+*.log
+*.tlog
+*.tmp
+*.bak
+~$*
+
+# Testing
+TestResults/
+benchmarkDotNet.Artifacts/
+*.coverage
+*.coveragexml
+*.trx
+
+# Publish
+publish/
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+
+# Environment & secrets
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
